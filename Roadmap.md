@@ -10,7 +10,7 @@
 - [ ] Inserire modali di richiesta conferma per inizio e fine test
 - [ ] Controllo riduzione finestra durante test 
 
-## Testing
+## Testing
 - [ ] Creare altri scenari per test funzionali 
 - [ ] Tool per automatizzare test funzionali da maschera
 - [ ] Creare altri test JUnit 
@@ -33,7 +33,7 @@
 - [ ] Approfondire se GDPR compliance
 - [ ] Supporto multilingua
 
-## Documentazione 
+## Documentazione 
 - [ ] Scrittura Wiki 
 - [ ] Documentazione Codice
 - [ ] Casi d'uso
