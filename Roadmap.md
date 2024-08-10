@@ -1,4 +1,4 @@
-## Nuove funzionalità da aggiungere 
+## Nuove funzionalità da aggiungere 
 - [ ] Salvataggio risultati test in foglio Excel per ogni giocatore (con password) 
 - [ ] Dare possibilità di salvataggio risultati in locale (con password) 
 - [ ] Invio feedback via email
