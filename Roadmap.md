@@ -5,7 +5,7 @@
 - [ ] Upload questionari per test via file Excel
 - [ ] Aggiungere un timer in pagina
 
-# Modifica funzionalità già esistenti
+## Modifica funzionalità già esistenti
 - [ ] Prima di passare al quiz, controllare se giocatore esiste già nel database per quel test
 - [ ] Inserire modali di richiesta conferma per inizio e fine test
 - [ ] Controllo riduzione finestra durante test 
