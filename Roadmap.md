@@ -4,6 +4,8 @@
 - [ ] Invio feedback via email
 - [ ] Upload questionari per test via file Excel
 - [ ] Aggiungere un timer in pagina
+- [ ] Mobile version 
+- [ ] Gamification
 
 ## Modifica funzionalità già esistenti
 - [ ] Prima di passare al quiz, controllare se giocatore esiste già nel database per quel test
@@ -38,3 +40,4 @@
 - [ ] Documentazione Codice
 - [ ] Casi d'uso
 - [ ] Definizione linee guida progetto
+- [ ] Video Tutorial
