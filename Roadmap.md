@@ -1,3 +1,5 @@
+Status Board: https://github.com/users/davidefella/projects/6/views/2
+
 ## Nuove funzionalità da aggiungere 
 - 🚧 Salvataggio risultati test in foglio Excel per ogni giocatore (con password)
 - 🚧 Dare possibilità di salvataggio report risultati in locale (con password) con pdf/excel 
