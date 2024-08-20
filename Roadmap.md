@@ -1,7 +1,7 @@
 ## Nuove funzionalità da aggiungere 
-- [ ] Salvataggio risultati test in foglio Excel per ogni giocatore (con password) 
+- WORK-IN-PROGRESS Salvataggio risultati test in foglio Excel per ogni giocatore (con password) 
 - [ ] Tracciamento quali domande sono state indovinate, sbagliate e non risposte
-- [ ] Dare possibilità di salvataggio report risultati in locale (con password) con pdf/excel
+- WORK-IN-PROGRESS Dare possibilità di salvataggio report risultati in locale (con password) con pdf/excel
 - [ ] Invio feedback via email
 - [ ] Upload questionari per test via file Excel
 - [ ] Aggiungere un timer in pagina
