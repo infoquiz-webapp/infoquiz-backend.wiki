@@ -9,6 +9,7 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 - [ ] Aggiungere un timer in pagina
 - [ ] Mobile version 
 - [ ] Gamification
+- [ ] IA (OpenAI)
 
 ## Modifica funzionalità già esistenti
 - [ ] Prima di passare al quiz, controllare se giocatore esiste già nel database per quel test
