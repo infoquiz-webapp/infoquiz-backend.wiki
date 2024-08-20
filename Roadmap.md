@@ -38,6 +38,7 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 - [ ] Creare sito web
 - [ ] Approfondire se GDPR compliance
 - [ ] Supporto multilingua
+- [ ] Newsletter
 
 ## Documentazione 
 - [ ] Scrittura Wiki 
