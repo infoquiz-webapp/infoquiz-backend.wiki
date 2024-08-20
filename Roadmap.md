@@ -47,3 +47,4 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 - [ ] Casi d'uso
 - [ ] Definizione linee guida progetto
 - [ ] Video Tutorial
+- [ ] GDPR e Condizioni di utilizzo
