@@ -27,6 +27,7 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 ## Rilascio applicazione
 - [ ] Scelta provider
 - [ ] Test primo rilascio
+- [ ] Dockerizzazione applicazione
 
 ## UI/UX e SMM 
 - [ ] Tema per la webapp 
