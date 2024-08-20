@@ -33,8 +33,8 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 - [ ] Tema per la webapp 
 - [ ] Rifare pagine sito
 - [ ] Logo
-- [ ] Pagina Social
-- [ ] Server Discord per community e supporto
+- [ ] Pagine Social
+- [ ] Server Discord (o Slack) per community e supporto
 - [ ] Creare sito web
 - [ ] Approfondire se GDPR compliance
 - [ ] Supporto multilingua
