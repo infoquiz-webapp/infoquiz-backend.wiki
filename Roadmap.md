@@ -1,8 +1,6 @@
 Status Board: https://github.com/users/davidefella/projects/6/views/2
 
 ## Nuove funzionalità da aggiungere 
-- 🚧 Salvataggio risultati test in foglio Excel per ogni giocatore (con password)
-- 🚧 Dare possibilità di salvataggio report risultati in locale (con password) con pdf/excel 
 - [ ] Tracciamento quali domande sono state indovinate, sbagliate e non risposte
 - [ ] Invio feedback via email
 - [ ] Upload questionari per test via file Excel
@@ -15,6 +13,7 @@ Status Board: https://github.com/users/davidefella/projects/6/views/2
 - [ ] Prima di passare al quiz, controllare se giocatore esiste già nel database per quel test
 - [ ] Inserire modali di richiesta conferma per inizio e fine test
 - [ ] Controllo riduzione finestra durante test 
+- [ ] Ingegnerizzare funzionalità export excel (nuovo formato, password, report personalizzato per utente
 
 ## Testing
 - [ ] Creare altri scenari per test funzionali 
