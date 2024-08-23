@@ -1,4 +1,4 @@
-Status Board: https://github.com/users/davidefella/projects/6/views/2
+Status Board: https://github.com/orgs/infoquiz-webapp/projects/2/views/1
 
 ## Nuove funzionalità da aggiungere 
 - [ ] Tracciamento quali domande sono state indovinate, sbagliate e non risposte
